@@ -4267,7 +4267,7 @@
         "timestamp": "23:59 PM, Dec 01 2026",
         "username": "Winner",
         "photoUrl": "https://via.placeholder.com/40?text=Winner",
-        "tags": [],
+        "tags": ["usa", "actor"],
         "attachment": {
           "type": "youtube",
           "url": "https://youtu.be/3E5ioLf6Sck?si=G3oB9LuWdCpvvSiz"
