@@ -5911,6 +5911,19 @@
         "type": "xPost",
         "link": "ttps://x.com/YasserLebon/status/2123440016181637583?a=2a2nhoj1Pv5dwA9QsCI&s=20"
         }
+      },
+      {
+        "text": "",
+        "sender": "left",
+        "timestamp": "21:09 PM, Dec 02, 2026",
+        "username": "X",
+        "tags": ["cain"],
+        "photoUrl": "https://via.placeholder.com/40?text=X",
+        "tags": [],
+        "attachment": {
+        "type": "xPost",
+        "link": "https://x.com/YasserLebon/status/2128219268001268099?a=1ev8A5QtMse9TAE-i5I&s=20"
+        }
       }
     ]
   },
