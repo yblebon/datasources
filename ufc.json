@@ -3685,38 +3685,6 @@
 ],
 "2026-12-05":[
   {
-    "match_title": "Middleweight Bout | Fight 1: Israel Adesanya vs. Shara Magomedov",
-    "division": "Middleweight",
-    "main_card": true,
-    "date": "Sat, Dec 5, 2026, 6:00 PM UTC",
-    "location": "The Venue, Riyadh Saudi Arabia",
-    "fighter1": {
-      "name": "Israel Adesanya",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/ADESANYA_ISRAEL_L_03-28.png?itok=aIr9nof4",
-      "country": "Nigeria",
-      "ufc_profile": "https://www.ufc.com/athlete/israel-adesanya",
-      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4285679/israel-adesanya",
-      "score": "1.096009",
-      "winner": false
-    },
-    "fighter2": {
-      "name": "Shara Magomedov",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/MAGOMEDOV_SHARA_R_06-22.png?itok=7FqoiXhr",
-      "country": "Russia",
-      "ufc_profile": "https://www.ufc.com/athlete/shara-magomedov",
-      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4421784/shara-magomedov",
-      "score": "0.912402",
-      "winner": false
-    },
-    "odds": {
-      "fighter1": 1.096009,
-      "fighter2": 0.912402,
-      "raw": "name     coeff\n0  israel_adesanya  1.096009\n1  shara_magomedov  0.912402",
-      "status": "ok",
-      "metric": "coeff"
-    }
-  },
-  {
     "match_title": "Welterweight Bout | Fight 2: Ian Machado Garry vs. Yaroslav Amosov",
     "division": "Welterweight",
     "main_card": true,
@@ -3729,7 +3697,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/ian-machado-garry",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4738092/ian-machado-garry",
       "score": "0.993176",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Yaroslav Amosov",
@@ -3749,38 +3717,6 @@
     }
   },
   {
-    "match_title": "Heavyweight Bout | Fight 3: Serghei Spivac vs. Mario Pinto",
-    "division": "Heavyweight",
-    "main_card": true,
-    "date": "Sat, Dec 5, 2026, 6:00 PM UTC",
-    "location": "The Venue, Riyadh Saudi Arabia",
-    "fighter1": {
-      "name": "Serghei Spivac",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/SPIVAC_SERGHEI_L_08-22.png?itok=4zTw1bbp",
-      "country": "Moldova",
-      "ufc_profile": "https://www.ufc.com/athlete/serghei-spivac",
-      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4421246/serghei-spivac",
-      "score": "0.987045",
-      "winner": false
-    },
-    "fighter2": {
-      "name": "Mario Pinto",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PINTO_MARIO_R_10-11.png?itok=dYjm2-Hv",
-      "country": "Portugal",
-      "ufc_profile": "https://www.ufc.com/athlete/mario-pinto",
-      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5218817/mario-pinto",
-      "score": "1.013125",
-      "winner": false
-    },
-    "odds": {
-      "fighter1": 0.987045,
-      "fighter2": 1.013125,
-      "raw": "name     coeff\n0  serghei_spivac  0.987045\n1     mario_pinto  1.013125",
-      "status": "ok",
-      "metric": "coeff"
-    }
-  },
-  {
     "match_title": "Welterweight Bout | Fight 4: Levan Chokheli vs. Islam Dulatov",
     "division": "Welterweight",
     "main_card": true,
@@ -3793,7 +3729,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/levan-chokheli",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4867651/levan-chokheli",
       "score": "0.973228",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Islam Dulatov",
@@ -3825,7 +3761,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/mairon-santos-alves",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4914573/mairon-santos",
       "score": "1.028684",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Akbar Abdullaev",
@@ -3857,7 +3793,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/magomed-tuchalov",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5360467/magomed-tuchalov",
       "score": "1.039895",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Ion Cutelaba",
@@ -3898,7 +3834,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/jafel-filho",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/3896934/jafel-filho",
       "score": "1.053907",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 0.948851,
@@ -3941,35 +3877,6 @@
     }
   },
   {
-    "match_title": "Middleweight Bout | Fight 9: Marco Tulio vs. Jun Yong Park",
-    "division": "Middleweight",
-    "main_card": false,
-    "date": "Sat, Dec 5, 2026, 6:00 PM UTC",
-    "location": "The Venue, Riyadh Saudi Arabia",
-    "fighter1": {
-      "name": "Marco Tulio",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/12/TULIO_MARCO_L_01-11.png?itok=NdiJ7qdN",
-      "country": "Brazil",
-      "ufc_profile": "https://www.ufc.com/athlete/marco-tulio",
-      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5138111/marco-tulio",
-      "score": "0.0",
-      "winner": false
-    },
-    "fighter2": {
-      "name": "Jun Yong Park",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/PARK_JUNYONG_R_10-25.png?itok=EP89Vm8v",
-      "country": "South Korea",
-      "ufc_profile": "https://www.ufc.com/athlete/jun-yong-park",
-      "espn_profile": "",
-      "score": "0.0",
-      "winner": false
-    },
-    "odds": {
-      "status": "unavailable",
-      "reason": "no ESPN profile for Jun Yong Park"
-    }
-  },
-  {
     "match_title": "Bantamweight Bout | Fight 10: Pavel Andrusca vs. Mahammadali Osmanli",
     "division": "Bantamweight",
     "main_card": false,
@@ -3982,7 +3889,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/pavel-andrusca",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5445620/pavel-andrusca",
       "score": "0.929562",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Mahammadali Osmanli",
@@ -4023,7 +3930,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/matthieu-letho-duclos",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5013686/matthieu-letho-duclos",
       "score": "1",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 1.0,
@@ -4046,7 +3953,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/abdul-hussein",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4905308/abdul-hussein",
       "score": "0.957255",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Hecher Sosa",
