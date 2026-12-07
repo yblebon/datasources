@@ -3972,6 +3972,359 @@
       "metric": "coeff"
     }
   }
+],
+"2026-12-13":[
+  {
+    "match_title": "Lightweight Bout | Fight 1: Charles Oliveira vs. Diego Lopes",
+    "division": "Lightweight",
+    "main_card": true,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Charles Oliveira",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-03/OLIVEIRA_CHARLES_L_BMFMOCK.png?itok=ZzbBba4A",
+      "country": "Brazil",
+      "ufc_profile": "https://www.ufc.com/athlete/charles-oliveira",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira",
+      "score": "1.02063",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Diego Lopes",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/LOPES_DIEGO_R_01-31.png?itok=EB0y4HHj",
+      "country": "Brazil",
+      "ufc_profile": "https://www.ufc.com/athlete/diego-lopes",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes",
+      "score": "0.979787",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.02063,
+      "fighter2": 0.979787,
+      "raw": "name     coeff\n0  charles_oliveira  1.020630\n1       diego_lopes  0.979787",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Heavyweight Bout | Fight 2: Alex Pereira vs. Sergei Pavlovich",
+    "division": "Heavyweight",
+    "main_card": true,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Alex Pereira",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PEREIRA_ALEX_L.png?itok=40KEyjeK",
+      "country": "Brazil",
+      "ufc_profile": "https://www.ufc.com/athlete/alex-pereira",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira",
+      "score": "0.940487",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Sergei Pavlovich",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/PAVLOVICH_SERGEI_R_06-22.png?itok=ud2uD1Tl",
+      "country": "Russia",
+      "ufc_profile": "https://www.ufc.com/athlete/sergei-pavlovich",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich",
+      "score": "1.063279",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 0.940487,
+      "fighter2": 1.063279,
+      "raw": "name     coeff\n0      alex_pereira  0.940487\n1  sergei_pavlovich  1.063279",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Flyweight Bout | Fight 3: Brandon Moreno vs. Charles Johnson",
+    "division": "Flyweight",
+    "main_card": true,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Brandon Moreno",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/MORENO_BRANDON_L_09-12.png?itok=ot9Qm8dd",
+      "country": "Mexico",
+      "ufc_profile": "https://www.ufc.com/athlete/brandon-moreno",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/3027545/brandon-moreno",
+      "score": "1",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Charles Johnson",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-01/JOHNSON_CHARLES_R_01-24.png?itok=lctx4p36",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/charles-johnson",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4375156/charles-johnson",
+      "score": "1",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.0,
+      "fighter2": 1.0,
+      "raw": "name  coeff\n0   brandon_moreno    1.0\n1  charles_johnson    1.0",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Light Heavyweight Bout | Fight 4: Damian Pinas vs. Christopher Ewert",
+    "division": "Light Heavyweight",
+    "main_card": true,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Damian Pinas",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/PINAS_DAMIAN_L_10-03.png?itok=t4l_JJGI",
+      "country": "Aruba",
+      "ufc_profile": "https://www.ufc.com/athlete/damian-pinas",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5292022/damian-pinas",
+      "score": "1.059843",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Christopher Ewert",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-11/EWERT_CHRIS_L_08-12.png?itok=h7yM_zyT",
+      "country": "Chile",
+      "ufc_profile": "https://www.ufc.com/athlete/christopher-ewert",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5282842/chris-ewert",
+      "score": "0.943536",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.059843,
+      "fighter2": 0.943536,
+      "raw": "name     coeff\n0  damian_pinas  1.059843\n1   chris_ewert  0.943536",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Bantamweight Bout | Fight 5: Kyler Phillips vs. Ethyn Ewing",
+    "division": "Bantamweight",
+    "main_card": true,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Kyler Phillips",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/PHILLIPS_KYLER_L_04-18.png?itok=_NHWnCe-",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/kyler-phillips",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4237015/kyler-phillips",
+      "score": "1.043354",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Ethyn Ewing",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-11/EWING_ETHYN_R_11-15.png?itok=Oggk8fu6",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/ethyn-ewing",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4917037/ethyn-ewing",
+      "score": "0.958447",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.043354,
+      "fighter2": 0.958447,
+      "raw": "name     coeff\n0  kyler_phillips  1.043354\n1     ethyn_ewing  0.958447",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Lightweight Bout | Fight 6: Chase Hooper vs. Chris Padilla",
+    "division": "Lightweight",
+    "main_card": false,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Chase Hooper",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/HOOPER_CHASE_L_07-18.png?itok=epxlGnIj",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/chase-hooper",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4354421/chase-hooper",
+      "score": "1",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Chris Padilla",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PADILLA_CHRIS_R_03-22.png?itok=2FGqZbSQ",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/chris-padilla",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/3163772/chris-padilla",
+      "score": "1",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.0,
+      "fighter2": 1.0,
+      "raw": "name  coeff\n0   chase_hooper    1.0\n1  chris_padilla    1.0",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Bantamweight Bout | Fight 7: Chris Gutierrez vs. Cody Haddon",
+    "division": "Bantamweight",
+    "main_card": false,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Chris Gutierrez",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-10/GUTIERREZ_CHRIS_L_10-04.png?itok=eU_Snufo",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/chris-gutierrez",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/3961293/chris-gutierrez",
+      "score": "0.970907",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Cody Haddon",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/HADDON_CODY_R_05-30.png?itok=Kqbc3bNY",
+      "country": "Australia",
+      "ufc_profile": "https://www.ufc.com/athlete/cody-haddon",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5001014/cody-haddon",
+      "score": "1.029965",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 0.970907,
+      "fighter2": 1.029965,
+      "raw": "name     coeff\n0  chris_gutierrez  0.970907\n1      cody_haddon  1.029965",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Light Heavyweight Bout | Fight 8: Quentin Pasley vs. Junior Tafa",
+    "division": "Light Heavyweight",
+    "main_card": false,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Quentin Pasley",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-09/PASLEY_QUENTEN_L_09-08.png?itok=zn-OfZXx",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/quentin-pasley",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5307124/quentin-pasley",
+      "score": "1.039895",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Junior Tafa",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/TAFA_JUNIOR_R_06-06.png?itok=O41jc27J",
+      "country": "Australia",
+      "ufc_profile": "https://www.ufc.com/athlete/junior-tafa",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5122234/junior-tafa",
+      "score": "0.961636",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.039895,
+      "fighter2": 0.961636,
+      "raw": "name     coeff\n0  quentin_pasley  1.039895\n1     junior_tafa  0.961636",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Women's Bantamweight Bout | Fight 9: Jacqueline Cavalcanti vs. Michelle Montague",
+    "division": "Women's Bantamweight",
+    "main_card": false,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Jacqueline Cavalcanti",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-01/5/CAVALCANTI_JACQUELINE_L_08-24.png?itok=rK0zJEmM",
+      "country": "Portugal",
+      "ufc_profile": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4916251/jacqueline-cavalcanti",
+      "score": "1.021839",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Michelle Montague",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-04/MONTAGUE_MICHELLE_R_04-25.png?itok=vhILTJM0",
+      "country": "New Zealand",
+      "ufc_profile": "https://www.ufc.com/athlete/michelle-montague",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4916259/michelle-montague",
+      "score": "0.978628",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.021839,
+      "fighter2": 0.978628,
+      "raw": "name     coeff\n0  jacqueline_cavalcanti  1.021839\n1      michelle_montague  0.978628",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Featherweight Bout | Fight 10: Malcolm Wellmaker vs. John Yannis",
+    "division": "Featherweight",
+    "main_card": false,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Malcolm Wellmaker",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/WELLMAKER_MALCOM_L_10-10.png?itok=l6yncBbG",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/malcolm-wellmaker",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5212854/malcolm-wellmaker",
+      "score": "1.021372",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "John Yannis",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-06/YANNIS_JOHN_R_06-06.png?itok=JnB7fomQ",
+      "country": "United States",
+      "ufc_profile": "https://www.ufc.com/athlete/john-yannis",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5145575/john-yannis",
+      "score": "0.979075",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.021372,
+      "fighter2": 0.979075,
+      "raw": "name     coeff\n0  malcolm_wellmaker  1.021372\n1        john_yannis  0.979075",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  },
+  {
+    "match_title": "Flyweight Bout | Fight 11: Roque Conceicao vs. Nilson Rojas",
+    "division": "Flyweight",
+    "main_card": false,
+    "date": "Sun, Dec 13, 2:00 AM UTC",
+    "location": "T-Mobile Arena, Las Vegas United States",
+    "fighter1": {
+      "name": "Roque Conceicao",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/CONCEICAO_ROQUE_L.png?itok=Ltofzd50",
+      "country": "Brazil",
+      "ufc_profile": "https://www.ufc.com/athlete/roque-conceicao",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5310567/roque-conceicao",
+      "score": "1.06375",
+      "winner": false
+    },
+    "fighter2": {
+      "name": "Nilson Rojas",
+      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-08/ROJAS_NILSON_R_08-29.png?itok=FLmg-vOX",
+      "country": "Peru",
+      "ufc_profile": "https://www.ufc.com/athlete/nilson-rojas",
+      "espn_profile": "https://www.espn.com/mma/fighter/_/id/5399264/nilson-rojas",
+      "score": "0.940071",
+      "winner": false
+    },
+    "odds": {
+      "fighter1": 1.06375,
+      "fighter2": 0.940071,
+      "raw": "name     coeff\n0  roque_concei_o  1.063750\n1    nilson_rojas  0.940071",
+      "status": "ok",
+      "metric": "coeff"
+    }
+  }
 ]
-
 }
