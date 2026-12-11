@@ -4310,7 +4310,7 @@
         }
       },
       {
-        "text": "Jean-Marie Duthilleul, né le 18 novembre 1952 à Versailles et mort le 16 novembre 2026, est un architecte (École de Paris La Seine) et ingénieur (École polytechnique et École nationale des ponts et chaussées) français.Connu pour avoir notamment conçu la gare Avignon-TGV, mais aussi pour son travail sur les églises et de nombreux chantiers en Corée, en Chine et à l’étranger, il est décédé le 16 novembre, à l’âge de 73 ans. .",
+        "text": "Jean-Marie Duthilleul, né le 18 novembre 1952 à Versailles et mort le 16 novembre 2026, est un architecte (École de Paris La Seine) et ingénieur (École polytechnique et École nationale des ponts et chaussées) français.Connu pour avoir notamment conçu la gare Avignon-TGV, mais aussi pour son travail sur les églises et de nombreux chantiers en Corée, en Chine et à l’étranger, il est décédé le 16 novembre, à l’âge de 73 ans.",
         "sender": "left",
         "timestamp": "23:59 PM, Nov 16 2026",
         "username": "Winner",
@@ -4319,6 +4319,18 @@
         "attachment": {
           "type": "image",
           "url": "https://storage.yasserblebon.com/api/file/_Sf51Z0Y1usUDgsURsG5t"
+        }
+      },
+      {
+        "text": "'Christopher Curry, 10 December 2026, was a British businessman and the co-founder of Acorn Computers. Curry’s contribution to the technology industry is hard to overstate. He worked alongside Clive Sinclair at Sinclair Radionics, where contributed heavily to the company’s “Executive” pocket calculator – the first device of its type that sold for a then-startlingly-low £79.d to make digital devices mainstream and paved the way for more consumer-friendly personal computers to reach the market. In November 1990, the company now known as Arm came into being under the name Advanced RISC Machines Ltd, as a joint venture between Acorn, Apple, and chipmaker VLSI Technology.'",
+        "sender": "left",
+        "timestamp": "23:59 PM, Dec 10 2026",
+        "username": "Winner",
+        "photoUrl": "https://via.placeholder.com/40?text=Winner",
+        "tags": ["american", "founder", "T7"],
+        "attachment": {
+          "type": "image",
+          "url": "https://storage.yasserblebon.com/api/file/V6ymzy6xCuV74uvH99r5b"
         }
       }
     ]
