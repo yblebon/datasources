@@ -183,6 +183,18 @@
           "type": "image",
           "url": "https://storage.yasserblebon.com/api/file/1K8RGt0MEJNuUFhlt0tj8"
         }
+      },
+      {
+        "text": "'Norman John Goss, was an Australian rules footballer who played with South Melbourne and Hawthorn in the Australian Football League.He was originally from Port Melbourne, the club that his father had played for. He died on 11 December 2026, aged 75 after suffering from injuries sustained from a fall at his home.'",
+        "sender": "left",
+        "timestamp": "23:59 PM, Dec 11, 2026",
+        "username": "Doctor",
+        "photoUrl": "https://via.placeholder.com/40?text=Midi",
+        "tags": ["australia"],
+        "attachment": {
+          "type": "image",
+          "url": "https://storage.yasserblebon.com/api/file/iNpVtgUweGoazCNFpyIzb"
+        }
       }
     ]
   },
