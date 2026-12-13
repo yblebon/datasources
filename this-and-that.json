@@ -195,6 +195,18 @@
           "type": "image",
           "url": "https://storage.yasserblebon.com/api/file/iNpVtgUweGoazCNFpyIzb"
         }
+      },
+      {
+        "text": "'Il est décédé «ce matin vers 11 heures, à Paris, à l’hôpital Saint-Louis», des suites «d’une infection fulgurante», a déclaré Gilbert Mitterrand, le fils cadet de François et Danielle Mitterrand.'",
+        "sender": "left",
+        "timestamp": "23:59 PM, Dec 12, 2026",
+        "username": "Doctor",
+        "photoUrl": "https://via.placeholder.com/40?text=Midi",
+        "tags": ["france"],
+        "attachment": {
+          "type": "image",
+          "url": "https://storage.yasserblebon.com/api/file/52kHpnAPN6Vg_E5LsTE4V"
+        }
       }
     ]
   },
