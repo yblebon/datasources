@@ -3996,7 +3996,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/diego-lopes",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes",
       "score": "0.979787",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 1.02063,
@@ -4019,7 +4019,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/alex-pereira",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira",
       "score": "0.940487",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Sergei Pavlovich",
@@ -4051,7 +4051,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/brandon-moreno",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/3027545/brandon-moreno",
       "score": "1",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Charles Johnson",
@@ -4083,7 +4083,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/damian-pinas",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5292022/damian-pinas",
       "score": "1.059843",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Christopher Ewert",
@@ -4124,44 +4124,12 @@
       "ufc_profile": "https://www.ufc.com/athlete/ethyn-ewing",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4917037/ethyn-ewing",
       "score": "0.958447",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 1.043354,
       "fighter2": 0.958447,
       "raw": "name     coeff\n0  kyler_phillips  1.043354\n1     ethyn_ewing  0.958447",
-      "status": "ok",
-      "metric": "coeff"
-    }
-  },
-  {
-    "match_title": "Lightweight Bout | Fight 6: Chase Hooper vs. Chris Padilla",
-    "division": "Lightweight",
-    "main_card": false,
-    "date": "Sun, Dec 13, 2:00 AM UTC",
-    "location": "T-Mobile Arena, Las Vegas United States",
-    "fighter1": {
-      "name": "Chase Hooper",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-07/HOOPER_CHASE_L_07-18.png?itok=epxlGnIj",
-      "country": "United States",
-      "ufc_profile": "https://www.ufc.com/athlete/chase-hooper",
-      "espn_profile": "https://www.espn.com/mma/fighter/_/id/4354421/chase-hooper",
-      "score": "1",
-      "winner": false
-    },
-    "fighter2": {
-      "name": "Chris Padilla",
-      "icon": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2025-03/PADILLA_CHRIS_R_03-22.png?itok=2FGqZbSQ",
-      "country": "United States",
-      "ufc_profile": "https://www.ufc.com/athlete/chris-padilla",
-      "espn_profile": "https://www.espn.com/mma/fighter/_/id/3163772/chris-padilla",
-      "score": "1",
-      "winner": false
-    },
-    "odds": {
-      "fighter1": 1.0,
-      "fighter2": 1.0,
-      "raw": "name  coeff\n0   chase_hooper    1.0\n1  chris_padilla    1.0",
       "status": "ok",
       "metric": "coeff"
     }
@@ -4188,7 +4156,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/cody-haddon",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5001014/cody-haddon",
       "score": "1.029965",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 0.970907,
@@ -4220,7 +4188,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/junior-tafa",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5122234/junior-tafa",
       "score": "0.961636",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 1.039895,
@@ -4252,7 +4220,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/michelle-montague",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/4916259/michelle-montague",
       "score": "0.978628",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 1.021839,
@@ -4284,7 +4252,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/john-yannis",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5145575/john-yannis",
       "score": "0.979075",
-      "winner": false
+      "winner": true
     },
     "odds": {
       "fighter1": 1.021372,
@@ -4307,7 +4275,7 @@
       "ufc_profile": "https://www.ufc.com/athlete/roque-conceicao",
       "espn_profile": "https://www.espn.com/mma/fighter/_/id/5310567/roque-conceicao",
       "score": "1.06375",
-      "winner": false
+      "winner": true
     },
     "fighter2": {
       "name": "Nilson Rojas",
